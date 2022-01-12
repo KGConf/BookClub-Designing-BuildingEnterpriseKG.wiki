@@ -1,6 +1,6 @@
 # Welcome to the KGG Book Club Wiki about "Designing and Building Enterprise Knowledge Graphs"!
 
-This club is for reading [Designing and Building Enterprise Knowledge Graphs: Synthesis Lectures on Data, Semantics, and Knowledge](https://www.morganclaypoolpublishers.com/catalog_Orig/product_info.php?products_id=1658). 
+This club is for reading [Designing and Building Enterprise Knowledge Graphs: Synthesis Lectures on Data, Semantics, and Knowledge](https://www.morganclaypoolpublishers.com/catalog_Orig/product_info.php?products_id=1658) with authors **Juan Sequeda** and **Ora Lassila**.
 
 This is a book club, not a class; the participants are expected to, well, participate.  This can mean asking questions, proposing answers, and participating in discussions.
 
