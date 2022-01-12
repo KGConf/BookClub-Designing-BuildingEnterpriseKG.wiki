@@ -10,7 +10,7 @@ This is a professional meeting, and it is expected that all attendees will compo
 
 ## The Club Wiki
 
-We will use this Wiki to manage content for the book club.  Each session has its own page, summarized in the _**[Schedule](https://github.com/KGConf/BookClub-TheKnowledgeGraphCookbook/wiki/Book-Club-Reading-Schedule).**_  This is a wiki; we'd like all participants to contribute to it, including questions, answers, discussion points, etc. We want this to be a shared resource for the club. 
+We will use this Wiki to manage content for the book club.  Each session has its own page, summarized in the [Schedule](https://github.com/KGConf/BookClub-Designing-BuildingEnterpriseKG/wiki/Book-Club-Reading-Schedule).  This is a wiki; we'd like all participants to contribute to it, including questions, answers, discussion points, etc. We want this to be a shared resource for the club. 
 
 ### Contributing to the Wiki
 
